@@ -789,6 +789,8 @@ body::before { position: fixed; background:
 .horizon { background: transparent; }
 .horizon-wrap { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; -webkit-mask-image: linear-gradient(#000 calc(100% - 90px), transparent); mask-image: linear-gradient(#000 calc(100% - 90px), transparent); }
 .horizon { transform: translate(-50%, calc(100% - 120px)); }
+/* celular y tablet: el chat queda al final del hero, así que se deja aire sobre el arco (sube 120px) */
+@media (max-width: 1023px) { .hero { padding-bottom: 168px; } }
 .section + .section { border-top-color: transparent; background: linear-gradient(90deg, transparent, var(--line-strong), transparent) top / 100% 1px no-repeat; }
 
 /* ==========================================================================
@@ -1563,7 +1565,7 @@ body::before { position: fixed; background:
   var FORM_ENDPOINT = '';
   /* ÚNICO lugar donde se define el número de WhatsApp (formato internacional, sin + ni espacios).
      No se muestra en pantalla: solo se usa al abrir WhatsApp. */
-  var WA_NUMBER = '51994422549';
+  var WA_NUMBER = '51904417697';
   function waLink(text) { return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text); }
   Array.prototype.forEach.call(document.querySelectorAll('[data-wa-text]'), function (a) {
     a.addEventListener('click', function (e) {

@@ -1,0 +1,481 @@
+{
+  "meta": {
+    "title": "LunaLABS | Websites, online stores, automation and AI chatbots",
+    "description": "We design websites, online stores, automations and AI chatbots for small businesses in Peru and the United States. Free initial consultation. Landing pages from $37.50.",
+    "ogLocale": "en_US",
+    "imageAlt": "LunaLABS: websites, online stores, automation and AI chatbots",
+    "orgDescription": "Websites, online stores, automations, AI chatbots and technology consulting for small businesses in Peru and the United States."
+  },
+  "common": {
+    "skip": "Skip to content",
+    "requestQuote": "Request a quote",
+    "quote": "Get a quote",
+    "bookAnalysis": "Book a free consultation",
+    "withLunalabs": "With LunaLABS",
+    "today": "Today",
+    "interactiveDemo": "Interactive sample demo",
+    "home": "Home",
+    "catalog": "Catalog",
+    "contact": "Contact"
+  },
+  "a11y": {
+    "brandHome": "LunaLABS — home",
+    "mainNav": "Main",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "language": "Language",
+    "whatsappWrite": "Message LunaLABS on WhatsApp",
+    "whatsapp": "LunaLABS on WhatsApp",
+    "instagram": "LunaLABS on Instagram",
+    "linkedin": "LunaLABS on LinkedIn",
+    "bizType": "Choose a type of business",
+    "appScreens": "Sample app screens",
+    "trackPanel": "Illustrative example of project tracking: 62% overall progress and the status of each milestone",
+    "techCategories": "Technology categories",
+    "closeBooking": "Close scheduler",
+    "bookingFrame": "LunaLABS appointment scheduler"
+  },
+  "nav": {
+    "services": "Services",
+    "method": "How we work",
+    "commitments": "Commitments",
+    "faq": "FAQ"
+  },
+  "hero": {
+    "badge": "Free initial consultation",
+    "title": {
+      "line1": "Your business selling",
+      "line2": "and serving",
+      "line3": "24/7,",
+      "line4": "without doubling your work"
+    },
+    "subtitle": "We build your website, your app, your online store and the automations that take care of repetitive work. You focus on your customers; we make technology work for you.",
+    "point": {
+      "price": "Landing pages from $37.50*",
+      "clients": "Clients in Peru and the US"
+    },
+    "note": "*Applies to specific scenarios, delivered in one week. We confirm it during the initial consultation."
+  },
+  "demo": {
+    "chat": {
+      "business": "Your bakery",
+      "assistant": "AI assistant · replies instantly",
+      "msg1": "Hi, can you make a cake for this Saturday?",
+      "msg2": "Hi! Yes, we still have room. For how many people?",
+      "msg3": "For 15",
+      "msg4": "I recommend the medium one. Pickup or delivery?",
+      "msg5": "I'll pick it up at 5",
+      "msg6": "Done, booked for Saturday at 5:00 PM. If you'd rather talk to a person, type “agent”.",
+      "time1": "11:47 PM",
+      "time2": "11:48 PM",
+      "time3": "11:49 PM",
+      "orderTitle": "Order recorded",
+      "orderText": "While your business was closed",
+      "caption": "Illustrative chatbot example.",
+      "replay": "Replay"
+    },
+    "toast": {
+      "appointment": "Appointment booked",
+      "appointmentTime": "Tomorrow, 9:00 AM",
+      "quote": "Quote requested",
+      "quoteTime": "Just now",
+      "answered": "Question answered",
+      "answeredTime": "3:12 AM"
+    },
+    "web": {
+      "pick": "Choose your industry:",
+      "chips": {
+        "bakery": "Bakery",
+        "barber": "Barbershop",
+        "store": "Clothing store"
+      },
+      "biz": {
+        "bakery": {
+          "url": "yourbakery.com",
+          "name": "Your bakery",
+          "title": "Cakes to celebrate, hassle-free",
+          "text": "Order on WhatsApp and pick up whenever you like.",
+          "button": "Order my cake",
+          "a": "Birthdays",
+          "b": "Appetizers",
+          "c": "Desserts"
+        },
+        "barber": {
+          "url": "yourbarbershop.com",
+          "name": "Your barbershop",
+          "title": "Your haircut, at the time that suits you",
+          "text": "Book online and skip the line.",
+          "button": "Book my appointment",
+          "a": "Haircut",
+          "b": "Beard",
+          "c": "Combos"
+        },
+        "store": {
+          "url": "yourstore.com",
+          "name": "Your store",
+          "title": "The new collection, one message away",
+          "text": "Browse the catalog and buy from your phone.",
+          "button": "See sizes",
+          "a": "Women",
+          "b": "Men",
+          "c": "Deals"
+        }
+      }
+    },
+    "app": {
+      "bookings": "Bookings",
+      "business": "Your business",
+      "hint": "Tap an open time slot",
+      "busy": "Taken",
+      "free": "Open",
+      "booked": "Booked",
+      "confirmed": "Booking confirmed: {time}. We'll remind you.",
+      "cancelled": "Booking cancelled.",
+      "row1": "Cut and styling",
+      "row2": "Order for pickup",
+      "row3": "New inquiry",
+      "week": "This week's bookings",
+      "agendaToday": "Today's schedule",
+      "agenda": "Schedule",
+      "reports": "Reports",
+      "days": {
+        "mon": "M",
+        "tue": "T",
+        "wed": "W",
+        "thu": "T",
+        "fri": "F",
+        "sat": "S"
+      }
+    },
+    "flow": {
+      "step1": {
+        "title": "A message arrives",
+        "text": "“I want 2 boxes for Friday”"
+      },
+      "step2": {
+        "title": "AI understands it",
+        "text": "Product, quantity and date"
+      },
+      "step3": {
+        "title": "The order is recorded",
+        "text": "Straight into your system"
+      },
+      "step4": {
+        "title": "The receipt is generated",
+        "text": "Through your authorized provider"
+      },
+      "step5": {
+        "title": "The customer gets a reply",
+        "text": "Confirmation on WhatsApp"
+      },
+      "run": "Simulate an order",
+      "repeat": "Run again",
+      "idle": "Press the button and watch the flow.",
+      "processing": "Processing…",
+      "done": "Done: no data copied by hand."
+    },
+    "shop": {
+      "products": {
+        "cake": "Medium cake",
+        "box": "Box of 12",
+        "party": "Party pack"
+      },
+      "inStock": "in stock",
+      "sell": "Sell 1",
+      "soldOut": "Sold out",
+      "panel": "Your business dashboard",
+      "ordersToday": "Today's orders",
+      "paid": "Paid",
+      "onTheWay": "On the way",
+      "new": "New",
+      "orderRow": "{number} · {product}"
+    }
+  },
+  "problems": {
+    "eyebrow": "Sound familiar?",
+    "title": "Everyday problems, practical solutions",
+    "lead": "You don't need to understand technology. Tell us what costs you time or customers and we'll find the simplest solution.",
+    "chat": {
+      "title": "WhatsApp messages keep coming and you can't keep up",
+      "text": "The same questions over and over, at any hour. An AI chatbot answers for you and hands you the conversation when needed.",
+      "link": "See AI chatbots"
+    },
+    "web": {
+      "title": "You have no website, or it doesn't bring you customers",
+      "text": "A fast, clear landing page or a complete online store, so people can find you, message you and buy from you.",
+      "link": "See websites and stores"
+    },
+    "data": {
+      "title": "You spend hours copying data between systems",
+      "text": "We connect your tools and automate orders, reports and receipts to cut manual work and errors.",
+      "link": "See automations"
+    }
+  },
+  "services": {
+    "title": "Digital solutions for your business",
+    "lead": "Clear scope and pricing from the start. Pick a service and try it.",
+    "web": {
+      "name": "Web development",
+      "text": "Your online presence, ready to turn visitors into customers.",
+      "item1": "Custom, mobile-friendly landing pages and websites",
+      "item2": "Forms, WhatsApp integration and basic SEO",
+      "item3": "Hosting, domain and email on your own domain (from $5/month)",
+      "price": "From $37.50*",
+      "term": "Landing page in 1 week*"
+    },
+    "mobile": {
+      "name": "Mobile development",
+      "text": "Your business in your customers' pockets.",
+      "item1": "Android and iOS apps with Flutter or Expo",
+      "item2": "Integration with your systems and databases",
+      "item3": "App store publishing and support"
+    },
+    "customQuote": "Custom quote",
+    "customTerm": "Timeline depends on complexity",
+    "automation": {
+      "name": "Automations",
+      "text": "Let technology do the repetitive work.",
+      "item1": "Workflows with n8n, Make and Power Apps",
+      "item2": "Integration between your platforms",
+      "item3": "AI chatbots on WhatsApp and other channels, with handoff to a person",
+      "price": "Based on scope",
+      "term": "Quote after the initial consultation"
+    },
+    "commerce": {
+      "name": "E-commerce and ERP",
+      "text": "Sell online and manage your business in one place.",
+      "item1": "Shopify or WordPress stores with payment methods",
+      "item2": "ERP systems and management of orders, inventory and KPIs",
+      "item3": "E-invoicing with providers authorized by SUNAT (Peru's tax agency)"
+    },
+    "footnote": "*Specific scenarios. The final price depends on each project's scope and complexity. Demos are illustrative examples with fictitious data."
+  },
+  "method": {
+    "title": "First we understand your case. Then you decide.",
+    "lead": "A clear process, with timeline and price from the start. Every stage delivers something tangible.",
+    "step1": {
+      "price": "Free",
+      "title": "Initial consultation",
+      "text": "A conversation to learn about your business, understand what you need and point you in the best direction. No obligation to hire."
+    },
+    "step2": {
+      "price": "Before we start",
+      "title": "Proposal and agreement",
+      "text": "We define scope, technology, timeline and budget. 50% upfront or payment by milestones."
+    },
+    "step3": {
+      "price": "Projects from $37.50*",
+      "title": "Development and delivery",
+      "text": "We build with visible progress and get your solution up and running. A simple landing page can be ready in 1 week*."
+    },
+    "step4": {
+      "price": "Optional, from $5/month",
+      "title": "Ongoing support",
+      "text": "Monthly maintenance to keep your solution running."
+    },
+    "diag": {
+      "label": "Optional, before the project",
+      "title": "Full assessment",
+      "text": "An in-depth evaluation of your current projects and systems.",
+      "item1": "General review and technical evaluation",
+      "item2": "Process analysis",
+      "item3": "Automation opportunities",
+      "item4": "Improvement recommendations",
+      "price": "$30",
+      "once": "one-time payment",
+      "cta": "Request an assessment"
+    },
+    "footnote": "*Applies to specific scenarios (for example, simple landing pages), delivered in one week. Confirmed during the initial consultation."
+  },
+  "track": {
+    "eyebrow": "Continuous tracking",
+    "title": "You'll always know your project is moving forward",
+    "text": "No need to ask how it's going. We continuously track every project's progress, with milestones, status and next steps visible to you.",
+    "item1": "Clear milestones, each with its status",
+    "item2": "Progress updated regularly",
+    "item3": "Next steps and dates in sight",
+    "item4": "Early notice if the timeline changes",
+    "panel": {
+      "name": "Online store",
+      "sub": "Sample project · updated today",
+      "inProgress": "In progress",
+      "total": "Overall progress",
+      "m1": "Design approved",
+      "m1s": "Milestone 1 · delivered",
+      "done": "Done",
+      "m2": "Catalog and products uploaded",
+      "m2s": "Milestone 2 · delivered",
+      "m3": "Payments and order management",
+      "m3s": "Milestone 3 · in development",
+      "m4": "Testing and delivery",
+      "m4s": "Milestone 4 · up next",
+      "pending": "Pending",
+      "lastUpdate": "Last update",
+      "nextMilestone": "Next milestone",
+      "blockers": "Blockers",
+      "none": "None"
+    },
+    "note": "Sample illustration with fictitious data. Every project has its own milestones."
+  },
+  "tech": {
+    "eyebrow": "Technology",
+    "title": "Tools we use",
+    "lead": "We choose technology based on what your business needs, not the other way around.",
+    "webAutomation": "Web and automation",
+    "development": "Development",
+    "dataCloud": "Data and cloud",
+    "ai": "AI",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "mobileApps": "Mobile apps",
+    "codeSecurity": "Code security (SAST)",
+    "databases": "Databases",
+    "cloud": "Cloud"
+  },
+  "trust": {
+    "eyebrow": "Why LunaLABS",
+    "title": "We work responsibly",
+    "fact1": "Developers with experience at companies in Peru and abroad.",
+    "fact2": "Small businesses in Peru and the United States, working 100% remotely.",
+    "fact3": "Clear communication in Spanish or English.",
+    "pledge1": {
+      "title": "Everything clear before we start",
+      "text": "Scope, timeline, technology and price are agreed before we begin. No surprise costs."
+    },
+    "pledge2": {
+      "title": "Payments that are fair to both sides",
+      "text": "50% upfront. On projects with several milestones, you pay by milestone as we progress."
+    },
+    "pledge3": {
+      "title": "Visible progress",
+      "text": "You'll always know where we are and what's next. We share progress during development."
+    },
+    "pledge4": {
+      "title": "We stand behind our work",
+      "text": "If something within the agreed scope doesn't work as defined, we fix it."
+    }
+  },
+  "faq": {
+    "eyebrow": "Frequently asked questions",
+    "title": "Transparent terms",
+    "lead": "Pricing, payments, maintenance and timelines, with no fine print.",
+    "cost": {
+      "q": "How much does a project cost?",
+      "a": "<p>The price depends on the scope and complexity of each project. <strong>The initial consultation is free</strong> and, before we start, you get a proposal with scope, timeline and budget.</p><p>Landing pages start at <strong>$37.50</strong> in specific scenarios (for example, simple pages), delivered in one week. We confirm whether your case qualifies during the initial consultation.</p>"
+    },
+    "analysis": {
+      "q": "What are the initial consultation and the full assessment?",
+      "a": "<p>The <strong>initial consultation is free</strong>: we talk about your business, understand what you need and point you in the best direction.</p><p>The <strong>full assessment costs $30</strong> and includes a general review of your projects and systems, technical evaluation, process analysis, identification of automation opportunities and improvement recommendations.</p>"
+    },
+    "payments": {
+      "q": "How do payments work?",
+      "a": "<p>We work with a <strong>50% upfront payment</strong>. On projects with several milestones, payment is made <strong>by milestone</strong> as we progress.</p>"
+    },
+    "maintenance": {
+      "q": "Is maintenance mandatory?",
+      "a": "<p>No. Maintenance is <strong>optional</strong>, a benefit that keeps your solution working well after launch. It starts at <strong>$5 per month</strong>.</p><p>Scope and conditions are detailed in the proposal, so you can decide with all the information.</p>"
+    },
+    "hosting": {
+      "q": "Where is my project hosted?",
+      "a": "<p>We prefer to host projects on our cloud infrastructure, because it simplifies management, availability and maintenance. We can also advise you if you already have your own hosting or domain.</p>"
+    },
+    "abroad": {
+      "q": "Do you work with international clients?",
+      "a": "<p>Yes. We work remotely with small businesses in Peru and the United States, in Spanish and English.</p>"
+    },
+    "invoicing": {
+      "q": "How does e-invoicing work?",
+      "a": "<p>We help you integrate e-invoicing through providers authorized by SUNAT (Peru's tax agency) and connect it to your systems. Documents are issued through those providers.</p>"
+    },
+    "after": {
+      "q": "What happens after delivery?",
+      "a": "<p>We stand behind what we deliver: if something within the agreed scope doesn't work as defined, we fix it. And if you wish, you can continue with optional monthly maintenance.</p>"
+    }
+  },
+  "cta": {
+    "eyebrow": "Let's talk",
+    "title": "Have an idea?",
+    "titleHighlight": "Let's make it real.",
+    "lead": "Tell us what you need. We'll help you find a technology solution that fits your business. The initial consultation is free.",
+    "complete": "Fill in my request",
+    "meta": "Peru and US · ES / EN"
+  },
+  "form": {
+    "title": "Request your quote",
+    "name": {
+      "label": "Name",
+      "placeholder": "Your name"
+    },
+    "whatsapp": {
+      "label": "WhatsApp (digits only)",
+      "placeholder": "15551234567",
+      "hint": "Include the country code, no spaces or symbols."
+    },
+    "email": {
+      "label": "Email (optional)",
+      "placeholder": "you@company.com"
+    },
+    "service": {
+      "label": "What do you need?",
+      "select": "Select an option",
+      "analysis": "Initial consultation / assessment",
+      "other": "Other / not sure"
+    },
+    "message": {
+      "label": "Tell us about your idea",
+      "placeholder": "Briefly describe your business and what you want to achieve",
+      "hint": "/ 250 words max"
+    },
+    "honeypot": "Leave this field empty",
+    "submit": "Send request",
+    "legal": "We only use your data to answer your request. We don't share it with third parties.",
+    "errors": {
+      "nameShort": "Enter your name (at least 2 characters).",
+      "nameLong": "Your name can be up to 80 characters.",
+      "waEmpty": "Enter your WhatsApp number (digits only).",
+      "waDigits": "Use digits only, no spaces or symbols.",
+      "waLength": "The number must have 9 to 15 digits, including the country code (e.g. 15551234567).",
+      "email": "Enter a valid email, for example name@company.com.",
+      "words": "Maximum {max} words."
+    },
+    "status": {
+      "review": "Please check the highlighted fields.",
+      "opened": "Done. We opened WhatsApp with your message so you can send it. If it didn't open, <a href=\"{url}\" target=\"_blank\" rel=\"noopener\">click here</a>.",
+      "sending": "Sending…",
+      "thanks": "Thanks, {name}! We got your request and will be in touch soon.",
+      "failed": "We couldn't send the form. You can <a href=\"{url}\" target=\"_blank\" rel=\"noopener\">continue on WhatsApp</a> or email us at info@lunalabsstudio.com."
+    }
+  },
+  "whatsapp": {
+    "greeting": "Hi LunaLABS, I saw your website and I'd like to talk about a project. Can we set up a time?",
+    "form": {
+      "intro": "Hi LunaLABS, I'm {name}.",
+      "interest": "I'm interested in: {service}.",
+      "contact": "My WhatsApp: {whatsapp}",
+      "email": "Email: {email}"
+    },
+    "tooltip": "Message us on WhatsApp"
+  },
+  "footer": {
+    "tagline": "We build, connect and automate. Technology that drives your business.",
+    "motto": "Logistics through guidance · Digital Evolution",
+    "landing": "Landing pages",
+    "ecommerce": "E-commerce",
+    "chatbots": "AI chatbots",
+    "invoicing": "E-invoicing",
+    "hosting": "Hosting and email",
+    "company": "Company",
+    "start": "Get started",
+    "freeAnalysis": "Free initial consultation",
+    "diagnosis": "Assessment $30",
+    "remote": "Remote work · ES / EN",
+    "countries": "Peru and the United States",
+    "rights": "© 2026 LunaLABS. All rights reserved."
+  },
+  "booking": {
+    "title": "Book your free initial consultation",
+    "text": "Pick the day and time that work best for you. You'll get a confirmation by email.",
+    "loading": "Loading scheduler…",
+    "help": "Can't see the calendar? <a href=\"https://calendar.google.com/calendar/appointments/schedules/AcZssZ2LWMFB3g3_lNQ2ZuqBMeVXa7EAPyH0qRrtwTHzVEcr2GKhNqw94GO6WhNmzl1RcFMjvSV5IMX5?gv=true\" target=\"_blank\" rel=\"noopener\">Open it in a new tab</a> or email us at <a href=\"mailto:info@lunalabsstudio.com\">info@lunalabsstudio.com</a>"
+  }
+}

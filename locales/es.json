@@ -1,0 +1,481 @@
+{
+  "meta": {
+    "title": "LunaLABS | Páginas web, tiendas virtuales, automatización y chatbots con IA",
+    "description": "Diseñamos páginas web, tiendas virtuales, automatizaciones y chatbots con IA para microempresas en Perú y Estados Unidos. Análisis inicial sin costo. Landing pages desde S/ 150.",
+    "ogLocale": "es_PE",
+    "imageAlt": "LunaLABS: páginas web, tiendas virtuales, automatización y chatbots con IA",
+    "orgDescription": "Páginas web, tiendas virtuales, automatizaciones, chatbots con IA y consultoría tecnológica para microempresas en Perú y Estados Unidos."
+  },
+  "common": {
+    "skip": "Saltar al contenido",
+    "requestQuote": "Solicitar cotización",
+    "quote": "Cotizar",
+    "bookAnalysis": "Agendar análisis gratis",
+    "withLunalabs": "Con LunaLABS",
+    "today": "Hoy",
+    "interactiveDemo": "Demo interactiva de ejemplo",
+    "home": "Inicio",
+    "catalog": "Catálogo",
+    "contact": "Contacto"
+  },
+  "a11y": {
+    "brandHome": "LunaLABS — inicio",
+    "mainNav": "Principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "language": "Idioma",
+    "whatsappWrite": "Escribir a LunaLABS por WhatsApp",
+    "whatsapp": "WhatsApp de LunaLABS",
+    "instagram": "Instagram de LunaLABS",
+    "linkedin": "LinkedIn de LunaLABS",
+    "bizType": "Elige un tipo de negocio",
+    "appScreens": "Pantallas de la app de ejemplo",
+    "trackPanel": "Ejemplo ilustrativo del seguimiento de un proyecto: avance general del 62% y estado de cada hito",
+    "techCategories": "Categorías de tecnología",
+    "closeBooking": "Cerrar agenda",
+    "bookingFrame": "Agenda de citas de LunaLABS"
+  },
+  "nav": {
+    "services": "Servicios",
+    "method": "Cómo trabajamos",
+    "commitments": "Compromisos",
+    "faq": "Preguntas"
+  },
+  "hero": {
+    "badge": "Análisis inicial sin costo",
+    "title": {
+      "line1": "Tu negocio vendiendo",
+      "line2": "y atendiendo",
+      "line3": "las 24 horas,",
+      "line4": "sin trabajar el doble"
+    },
+    "subtitle": "Creamos tu web, tu app, tu tienda online y las automatizaciones que se encargan de lo repetitivo. Tú te enfocas en tus clientes; nosotros, en que la tecnología trabaje para ti.",
+    "point": {
+      "price": "Landing pages desde S/ 150*",
+      "clients": "Clientes en Perú y EE. UU."
+    },
+    "note": "*Aplica a escenarios específicos, con entrega en una semana. Lo confirmamos en el análisis inicial."
+  },
+  "demo": {
+    "chat": {
+      "business": "Tu pastelería",
+      "assistant": "Asistente con IA · responde al instante",
+      "msg1": "Hola, ¿hacen tortas para este sábado?",
+      "msg2": "¡Hola! Sí, todavía hay cupo. ¿Para cuántas personas?",
+      "msg3": "Para 15",
+      "msg4": "Te recomiendo la mediana. ¿La recoges o te la enviamos?",
+      "msg5": "La recojo a las 5",
+      "msg6": "Listo, anotado para el sábado a las 5:00 p. m. Si prefieres hablar con una persona, escribe «asesor».",
+      "time1": "11:47 p. m.",
+      "time2": "11:48 p. m.",
+      "time3": "11:49 p. m.",
+      "orderTitle": "Pedido registrado",
+      "orderText": "Mientras tu negocio estaba cerrado",
+      "caption": "Ejemplo ilustrativo de un chatbot.",
+      "replay": "Ver de nuevo"
+    },
+    "toast": {
+      "appointment": "Cita agendada",
+      "appointmentTime": "Mañana, 9:00 a. m.",
+      "quote": "Cotización solicitada",
+      "quoteTime": "Ahora mismo",
+      "answered": "Consulta respondida",
+      "answeredTime": "3:12 a. m."
+    },
+    "web": {
+      "pick": "Elige tu rubro:",
+      "chips": {
+        "bakery": "Pastelería",
+        "barber": "Barbería",
+        "store": "Tienda de ropa"
+      },
+      "biz": {
+        "bakery": {
+          "url": "tupasteleria.com",
+          "name": "Tu pastelería",
+          "title": "Tortas para celebrar sin complicarte",
+          "text": "Pide por WhatsApp y recoge cuando quieras.",
+          "button": "Pedir mi torta",
+          "a": "Cumpleaños",
+          "b": "Bocaditos",
+          "c": "Postres"
+        },
+        "barber": {
+          "url": "tubarberia.com",
+          "name": "Tu barbería",
+          "title": "Tu corte a la hora que te conviene",
+          "text": "Reserva en línea y llega sin hacer fila.",
+          "button": "Reservar mi cita",
+          "a": "Corte",
+          "b": "Barba",
+          "c": "Combos"
+        },
+        "store": {
+          "url": "tutienda.com",
+          "name": "Tu tienda",
+          "title": "La nueva colección, a un mensaje de ti",
+          "text": "Mira el catálogo y compra desde tu celular.",
+          "button": "Ver tallas",
+          "a": "Mujer",
+          "b": "Hombre",
+          "c": "Ofertas"
+        }
+      }
+    },
+    "app": {
+      "bookings": "Reservas",
+      "business": "Tu negocio",
+      "hint": "Toca un horario libre",
+      "busy": "Ocupado",
+      "free": "Libre",
+      "booked": "Reservado",
+      "confirmed": "Reserva confirmada: {time}. Te avisamos antes.",
+      "cancelled": "Reserva cancelada.",
+      "row1": "Corte y peinado",
+      "row2": "Pedido para recoger",
+      "row3": "Consulta nueva",
+      "week": "Reservas de la semana",
+      "agendaToday": "Agenda de hoy",
+      "agenda": "Agenda",
+      "reports": "Reportes",
+      "days": {
+        "mon": "L",
+        "tue": "M",
+        "wed": "M",
+        "thu": "J",
+        "fri": "V",
+        "sat": "S"
+      }
+    },
+    "flow": {
+      "step1": {
+        "title": "Llega un mensaje",
+        "text": "«Quiero 2 cajas para el viernes»"
+      },
+      "step2": {
+        "title": "La IA lo entiende",
+        "text": "Producto, cantidad y fecha"
+      },
+      "step3": {
+        "title": "Se registra el pedido",
+        "text": "Directo en tu sistema"
+      },
+      "step4": {
+        "title": "Se genera el comprobante",
+        "text": "Con tu proveedor autorizado"
+      },
+      "step5": {
+        "title": "El cliente recibe respuesta",
+        "text": "Confirmación por WhatsApp"
+      },
+      "run": "Simular un pedido",
+      "repeat": "Repetir",
+      "idle": "Presiona el botón y mira el recorrido.",
+      "processing": "Procesando…",
+      "done": "Listo: sin copiar ni un dato a mano."
+    },
+    "shop": {
+      "products": {
+        "cake": "Torta mediana",
+        "box": "Caja de 12",
+        "party": "Pack fiesta"
+      },
+      "inStock": "en stock",
+      "sell": "Vender 1",
+      "soldOut": "Agotado",
+      "panel": "Panel de tu negocio",
+      "ordersToday": "Pedidos de hoy",
+      "paid": "Pagado",
+      "onTheWay": "En camino",
+      "new": "Nuevo",
+      "orderRow": "{number} · {product}"
+    }
+  },
+  "problems": {
+    "eyebrow": "¿Te suena familiar?",
+    "title": "Problemas de todos los días, con soluciones concretas",
+    "lead": "No necesitas entender de tecnología. Cuéntanos qué te quita tiempo o clientes y buscamos la solución más simple.",
+    "chat": {
+      "title": "Te escriben por WhatsApp y no das abasto",
+      "text": "Las mismas preguntas una y otra vez, a cualquier hora. Un chatbot con IA responde por ti y te pasa la conversación cuando hace falta.",
+      "link": "Ver chatbots con IA"
+    },
+    "web": {
+      "title": "No tienes web, o tu web no te trae clientes",
+      "text": "Una landing page rápida y clara, o una tienda virtual completa, para que te encuentren, te escriban y te compren.",
+      "link": "Ver páginas y tiendas"
+    },
+    "data": {
+      "title": "Pasas horas copiando datos entre sistemas",
+      "text": "Conectamos tus herramientas y automatizamos pedidos, reportes y comprobantes para reducir tareas manuales y errores.",
+      "link": "Ver automatizaciones"
+    }
+  },
+  "services": {
+    "title": "Soluciones digitales para tu negocio",
+    "lead": "Alcance y precio claros desde el inicio. Elige un servicio y pruébalo.",
+    "web": {
+      "name": "Desarrollo web",
+      "text": "Tu presencia en internet, lista para convertir visitas en clientes.",
+      "item1": "Landing pages y sitios web a medida, adaptados a celular",
+      "item2": "Formularios, integración con WhatsApp y SEO básico",
+      "item3": "Hosting, dominio y correo con tu propio dominio (desde S/ 20/mes)",
+      "price": "Desde S/ 150*",
+      "term": "Landing page en 1 semana*"
+    },
+    "mobile": {
+      "name": "Desarrollo móvil",
+      "text": "Tu negocio en el bolsillo de tus clientes.",
+      "item1": "Apps para Android e iOS con Flutter o Expo",
+      "item2": "Conexión con tus sistemas y bases de datos",
+      "item3": "Publicación en tiendas y soporte"
+    },
+    "customQuote": "Cotización a medida",
+    "customTerm": "Plazo según la complejidad",
+    "automation": {
+      "name": "Automatizaciones",
+      "text": "Que la tecnología haga el trabajo repetitivo.",
+      "item1": "Flujos con n8n, Make y Power Apps",
+      "item2": "Integración entre tus plataformas",
+      "item3": "Chatbots con IA en WhatsApp y otros canales, con derivación a una persona",
+      "price": "Según el alcance",
+      "term": "Cotización tras el análisis inicial"
+    },
+    "commerce": {
+      "name": "E-commerce y ERP",
+      "text": "Vende por internet y gestiona tu negocio en un solo lugar.",
+      "item1": "Tiendas en Shopify o WordPress con medios de pago",
+      "item2": "Sistemas ERP y gestión de pedidos, inventario e indicadores",
+      "item3": "Facturación electrónica con proveedores autorizados por SUNAT"
+    },
+    "footnote": "*Escenarios específicos. El precio final depende del alcance y la complejidad de cada proyecto. Las demostraciones son ejemplos ilustrativos con datos ficticios."
+  },
+  "method": {
+    "title": "Primero entendemos tu caso. Después decides.",
+    "lead": "Un proceso claro, con plazos y precio desde el inicio. Cada etapa deja algo tangible.",
+    "step1": {
+      "price": "Sin costo",
+      "title": "Análisis inicial",
+      "text": "Una conversación para conocer tu negocio, entender qué necesitas y orientarte sobre el mejor camino. Sin compromiso de contratación."
+    },
+    "step2": {
+      "price": "Antes de empezar",
+      "title": "Propuesta y acuerdo",
+      "text": "Definimos alcance, tecnología, tiempos y presupuesto. Adelanto del 50% o pago por hitos."
+    },
+    "step3": {
+      "price": "Proyectos desde S/ 150*",
+      "title": "Desarrollo y entrega",
+      "text": "Construimos con avances visibles y ponemos tu solución en funcionamiento. Una landing sencilla puede estar lista en 1 semana*."
+    },
+    "step4": {
+      "price": "Opcional, desde S/ 20/mes",
+      "title": "Acompañamiento",
+      "text": "Mantenimiento mensual para que tu solución siga operativa."
+    },
+    "diag": {
+      "label": "Opcional, antes del proyecto",
+      "title": "Diagnóstico completo",
+      "text": "Evaluamos a fondo tus proyectos y sistemas actuales.",
+      "item1": "Revisión general y evaluación técnica",
+      "item2": "Análisis de procesos",
+      "item3": "Oportunidades de automatización",
+      "item4": "Recomendaciones de mejora",
+      "price": "S/ 120",
+      "once": "pago único",
+      "cta": "Solicitar diagnóstico"
+    },
+    "footnote": "*Aplica a escenarios específicos (por ejemplo, landing pages sencillas), con entrega en una semana. Se confirma en el análisis inicial."
+  },
+  "track": {
+    "eyebrow": "Seguimiento continuo",
+    "title": "Sabrás en todo momento que tu proyecto avanza",
+    "text": "No tendrás que preguntar cómo va. Llevamos un control continuo del avance de cada proyecto, con hitos, estado y próximos pasos visibles para ti.",
+    "item1": "Hitos claros, cada uno con su estado",
+    "item2": "Avance actualizado de forma periódica",
+    "item3": "Próximos pasos y fechas a la vista",
+    "item4": "Aviso temprano si algo cambia en el plazo",
+    "panel": {
+      "name": "Tienda virtual",
+      "sub": "Proyecto de ejemplo · actualizado hoy",
+      "inProgress": "En curso",
+      "total": "Avance general",
+      "m1": "Diseño aprobado",
+      "m1s": "Hito 1 · entregado",
+      "done": "Listo",
+      "m2": "Catálogo y productos cargados",
+      "m2s": "Hito 2 · entregado",
+      "m3": "Pagos y gestión de pedidos",
+      "m3s": "Hito 3 · en desarrollo",
+      "m4": "Pruebas y entrega",
+      "m4s": "Hito 4 · próximo",
+      "pending": "Pendiente",
+      "lastUpdate": "Última actualización",
+      "nextMilestone": "Próximo hito",
+      "blockers": "Bloqueos",
+      "none": "Ninguno"
+    },
+    "note": "Ilustración de ejemplo con datos ficticios. Cada proyecto tiene sus propios hitos."
+  },
+  "tech": {
+    "eyebrow": "Tecnología",
+    "title": "Herramientas que utilizamos",
+    "lead": "Elegimos la tecnología según lo que tu negocio necesita, no al revés.",
+    "webAutomation": "Web y automatización",
+    "development": "Desarrollo",
+    "dataCloud": "Datos y nube",
+    "ai": "IA",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "mobileApps": "Apps móviles",
+    "codeSecurity": "Seguridad del código (SAST)",
+    "databases": "Bases de datos",
+    "cloud": "Cloud"
+  },
+  "trust": {
+    "eyebrow": "Por qué LunaLABS",
+    "title": "Trabajamos con responsabilidad",
+    "fact1": "Desarrolladores con trayectoria en empresas de Perú y del extranjero.",
+    "fact2": "Microempresas en Perú y Estados Unidos, con trabajo 100% remoto.",
+    "fact3": "Comunicación clara en español o inglés.",
+    "pledge1": {
+      "title": "Todo claro antes de empezar",
+      "text": "Alcance, plazos, tecnología y precio quedan acordados antes de iniciar. Sin costos sorpresa."
+    },
+    "pledge2": {
+      "title": "Pagos justos para ambos",
+      "text": "Adelanto del 50%. En proyectos con varios hitos, pagas por hitos a medida que avanzamos."
+    },
+    "pledge3": {
+      "title": "Avances visibles",
+      "text": "Sabrás siempre en qué punto estamos y qué sigue. Presentamos avances durante el desarrollo."
+    },
+    "pledge4": {
+      "title": "Respondemos por lo entregado",
+      "text": "Si algo del alcance acordado no funciona como se definió, lo corregimos."
+    }
+  },
+  "faq": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Transparencia comercial",
+    "lead": "Precios, pagos, mantenimiento y plazos, explicados sin letra chica.",
+    "cost": {
+      "q": "¿Cuánto cuesta un proyecto?",
+      "a": "<p>El precio depende del alcance y la complejidad de cada proyecto. <strong>El análisis inicial no tiene costo</strong> y, antes de empezar, recibes una propuesta con alcance, plazos y presupuesto.</p><p>Las landing pages parten desde <strong>S/ 150</strong> en escenarios específicos (por ejemplo, páginas sencillas), con entrega en una semana. En el análisis inicial confirmamos si tu caso aplica.</p>"
+    },
+    "analysis": {
+      "q": "¿En qué consisten el análisis inicial y el diagnóstico completo?",
+      "a": "<p>El <strong>análisis inicial es gratuito</strong>: conversamos sobre tu negocio, entendemos qué necesitas y te orientamos sobre el mejor camino.</p><p>El <strong>diagnóstico completo cuesta S/ 120</strong> e incluye revisión general de tus proyectos y sistemas, evaluación técnica, análisis de procesos, identificación de oportunidades de automatización y recomendaciones de mejora.</p>"
+    },
+    "payments": {
+      "q": "¿Cómo se realizan los pagos?",
+      "a": "<p>Trabajamos con un <strong>adelanto del 50%</strong> del proyecto. En proyectos con varios hitos, el pago se realiza <strong>por hitos</strong>, a medida que avanzamos.</p>"
+    },
+    "maintenance": {
+      "q": "¿El mantenimiento es obligatorio?",
+      "a": "<p>No. El mantenimiento es <strong>opcional</strong> y es un beneficio para que tu solución siga funcionando bien después del lanzamiento. Parte desde <strong>S/ 20 al mes</strong>.</p><p>El alcance y las condiciones se detallan en la propuesta, para que decidas con toda la información.</p>"
+    },
+    "hosting": {
+      "q": "¿Dónde se aloja mi proyecto?",
+      "a": "<p>Preferimos alojar los proyectos en nuestra infraestructura cloud, porque facilita su administración, disponibilidad y mantenimiento. También podemos orientarte si ya cuentas con tu propio hosting o dominio.</p>"
+    },
+    "abroad": {
+      "q": "¿Trabajan con clientes del extranjero?",
+      "a": "<p>Sí. Trabajamos de forma remota con microempresas en Perú y Estados Unidos, y atendemos en español e inglés.</p>"
+    },
+    "invoicing": {
+      "q": "¿Cómo funciona la facturación electrónica?",
+      "a": "<p>Te ayudamos a integrar facturación electrónica mediante proveedores autorizados por SUNAT y a conectarla con tus sistemas. La emisión de comprobantes se realiza a través de esos proveedores.</p>"
+    },
+    "after": {
+      "q": "¿Qué pasa después de la entrega?",
+      "a": "<p>Respondemos por lo que entregamos: si algo del alcance acordado no funciona como se definió, lo corregimos. Y si lo deseas, puedes continuar con el mantenimiento mensual opcional.</p>"
+    }
+  },
+  "cta": {
+    "eyebrow": "Hablemos",
+    "title": "¿Tienes una idea?",
+    "titleHighlight": "Hagámosla realidad.",
+    "lead": "Cuéntanos qué necesitas. Te ayudaremos a encontrar una solución tecnológica que se adapte a tu negocio. El análisis inicial no tiene costo.",
+    "complete": "Completar mi consulta",
+    "meta": "Perú y EE. UU. · ES / EN"
+  },
+  "form": {
+    "title": "Solicita tu cotización",
+    "name": {
+      "label": "Nombre",
+      "placeholder": "Tu nombre"
+    },
+    "whatsapp": {
+      "label": "WhatsApp (solo números)",
+      "placeholder": "51999999999",
+      "hint": "Con código de país, sin espacios ni símbolos."
+    },
+    "email": {
+      "label": "Correo (opcional)",
+      "placeholder": "tu@empresa.com"
+    },
+    "service": {
+      "label": "¿Qué necesitas?",
+      "select": "Selecciona una opción",
+      "analysis": "Análisis inicial / diagnóstico",
+      "other": "Otro / no estoy seguro"
+    },
+    "message": {
+      "label": "Cuéntanos tu idea",
+      "placeholder": "Breve descripción de tu negocio y lo que quieres lograr",
+      "hint": "/ 250 palabras como máximo"
+    },
+    "honeypot": "No llenar este campo",
+    "submit": "Enviar consulta",
+    "legal": "Usaremos tus datos únicamente para responder tu consulta. No los compartimos con terceros.",
+    "errors": {
+      "nameShort": "Escribe tu nombre (mínimo 2 caracteres).",
+      "nameLong": "El nombre puede tener hasta 80 caracteres.",
+      "waEmpty": "Escribe tu número de WhatsApp (solo números).",
+      "waDigits": "Escribe solo números, sin espacios ni símbolos.",
+      "waLength": "El número debe tener entre 9 y 15 dígitos, con código de país (ej. 51999999999).",
+      "email": "Escribe un correo válido, por ejemplo nombre@empresa.com.",
+      "words": "Máximo {max} palabras."
+    },
+    "status": {
+      "review": "Revisa los campos marcados.",
+      "opened": "Listo. Te abrimos WhatsApp con tu mensaje para que lo envíes. Si no se abrió, <a href=\"{url}\" target=\"_blank\" rel=\"noopener\">haz clic aquí</a>.",
+      "sending": "Enviando…",
+      "thanks": "¡Gracias, {name}! Recibimos tu consulta y te escribiremos pronto.",
+      "failed": "No pudimos enviar el formulario. Puedes <a href=\"{url}\" target=\"_blank\" rel=\"noopener\">continuar por WhatsApp</a> o escribirnos a info@lunalabsstudio.com."
+    }
+  },
+  "whatsapp": {
+    "greeting": "Hola LunaLABS, vi su sitio web y me gustaría conversar sobre un proyecto. ¿Podemos coordinar?",
+    "form": {
+      "intro": "Hola LunaLABS, soy {name}.",
+      "interest": "Me interesa: {service}.",
+      "contact": "Mi WhatsApp: {whatsapp}",
+      "email": "Correo: {email}"
+    },
+    "tooltip": "Escríbenos por WhatsApp"
+  },
+  "footer": {
+    "tagline": "Construimos, conectamos y automatizamos. Tecnología que impulsa tu negocio.",
+    "motto": "Logistics through guidance · Digital Evolution",
+    "landing": "Landing pages",
+    "ecommerce": "E-commerce",
+    "chatbots": "Chatbots con IA",
+    "invoicing": "Facturación electrónica",
+    "hosting": "Hosting y correo",
+    "company": "Empresa",
+    "start": "Empieza",
+    "freeAnalysis": "Análisis inicial gratis",
+    "diagnosis": "Diagnóstico S/ 120",
+    "remote": "Trabajo remoto · ES / EN",
+    "countries": "Perú y Estados Unidos",
+    "rights": "© 2026 LunaLABS. Todos los derechos reservados."
+  },
+  "booking": {
+    "title": "Agenda tu análisis inicial (sin costo)",
+    "text": "Elige el día y la hora que mejor te funcionen. Recibirás la confirmación por correo.",
+    "loading": "Cargando agenda…",
+    "help": "¿No se ve el calendario? <a href=\"https://calendar.google.com/calendar/appointments/schedules/AcZssZ2LWMFB3g3_lNQ2ZuqBMeVXa7EAPyH0qRrtwTHzVEcr2GKhNqw94GO6WhNmzl1RcFMjvSV5IMX5?gv=true\" target=\"_blank\" rel=\"noopener\">Ábrelo en una pestaña nueva</a> o escríbenos a <a href=\"mailto:info@lunalabsstudio.com\">info@lunalabsstudio.com</a>"
+  }
+}
